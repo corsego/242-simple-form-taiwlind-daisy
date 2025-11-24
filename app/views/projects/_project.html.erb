@@ -1,0 +1,56 @@
+<div id="<%= dom_id project %>" class="w-full sm:w-auto my-5 space-y-5">
+  <div>
+    <strong class="block font-medium mb-1">Name:</strong>
+    <%= project.name %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Description:</strong>
+    <%= project.description %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Status:</strong>
+    <%= project.status %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Priority:</strong>
+    <%= project.priority %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Start date:</strong>
+    <%= project.start_date %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Due date:</strong>
+    <%= project.due_date %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Budget:</strong>
+    <%= project.budget %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Scheduled at:</strong>
+    <%= project.scheduled_at %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Is active:</strong>
+    <%= project.is_active? ? "Yes" : "No" %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Category:</strong>
+    <%= project.category %>
+  </div>
+
+  <div>
+    <strong class="block font-medium mb-1">Tags:</strong>
+    <%= project.tags %>
+  </div>
+</div>
